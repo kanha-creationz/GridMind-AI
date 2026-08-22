@@ -1,0 +1,6 @@
+{
+  "name": "GridMind AI",
+  "description": "Smart Energy. Smarter Decisions. AI-powered smart grid, ML load forecasting, dynamic pricing, IoT meter telemetry, and blockchain transaction audit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
